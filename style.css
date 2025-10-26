@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Google Sans Code", monospace;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    background: url('img/4k-minimalist-orange-aesthetic-forest-4dy7tgghgni5mwwc.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.conteiner {
+    width: 420px;
+    background-color: transparent;
+    border: 3px solid #f473ad84;
+    border-radius: 20px;
+    color: white;
+    padding: 30px 40px;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+    backdrop-filter: blur(9px);
+}
+.conteiner h1 {
+    font-size: 36px;
+    text-align: center;
+}
+.input-box{
+    position: relative;
+    width: 100%;
+    height: 50%;
+    margin: 30px 0;
+}
+
+.input-box input{
+    max-width: 100%;
+    height: 100%;
+    width: 100%;
+    background-color: transparent;
+    outline: none;
+    border: 2px solid #f473ad84;
+    border-radius: 40px;
+    font-size: 16px;
+    color: white;
+    padding: 20px 45px 20px 20px;
+}
+
+.input-box input::placeholder {
+    color: rgba(255, 255, 255, 0.712);
+}
+
+.input-box i {
+    position: absolute;
+    height: 20px;
+    font-size: 20px;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+}
+
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    margin: -15px 0 15px;
+
+    font-size: 0.8rem;
+}
+
+.remember-forgot label  input{
+    accent-color: #ffff;
+    margin-right: 5px;
+}
+
+.remember-forgot a { 
+    text-decoration: none;
+    color: white;
+}
+
+.remember-forgot a:hover{
+    text-decoration: underline;
+}
+
+.login {
+    width: 100%;
+    height: 50px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    color: #5b343433;
+    font-weight: 600px;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+    transition: 0.5s ease;
+}
+.login:hover{
+    background: transparent;
+    color: #fefcfcb1;
+    border: 2px solid #f473ad4b;
+}
+
+.register-link {
+    display: flex;
+    justify-content: center;
+    font-size: 14px;
+    margin: 20px 0 15px;
+}
+
+.register-link a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+.register-link a:hover{
+    text-decoration: underline;
+}
